@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="409dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/download"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="62dp"
+            android:layout_marginTop="104dp"
+            android:layout_marginEnd="84dp"
+            android:text="Tasbeeh"
+            android:textColor="#090707"
+            android:textSize="70sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtcount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="168dp"
+            android:layout_marginEnd="192dp"
+            android:text="0"
+            android:textColor="#0F0C0C"
+            android:textSize="90sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+        <Button
+            android:id="@+id/btnCount"
+            android:layout_width="114dp"
+            android:layout_height="93dp"
+            android:layout_marginStart="140dp"
+            android:layout_marginEnd="157dp"
+            android:backgroundTint="#2F2929"
+            android:text="count"
+            android:textSize="25sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtcount" />
+
+        <Button
+            android:id="@+id/btn33"
+            android:layout_width="136dp"
+            android:layout_height="51dp"
+            android:layout_marginStart="49dp"
+            android:layout_marginEnd="34dp"
+            android:backgroundTint="#312C2C"
+            android:text="Limit 33"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toStartOf="@+id/btn100"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnCount" />
+
+        <Button
+            android:id="@+id/btnNoLimit"
+            android:layout_width="136dp"
+            android:layout_height="51dp"
+            android:layout_marginStart="43dp"
+            android:layout_marginTop="7dp"
+            android:layout_marginEnd="47dp"
+            android:backgroundTint="#312C2C"
+            android:text="No limit"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnset"
+            app:layout_constraintTop_toBottomOf="@+id/btn100" />
+
+        <Button
+            android:id="@+id/btnset"
+            android:layout_width="136dp"
+            android:layout_height="51dp"
+            android:layout_marginStart="49dp"
+            android:layout_marginTop="21dp"
+            android:layout_marginEnd="43dp"
+            android:backgroundTint="#312C2C"
+            android:text="Reset"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toStartOf="@+id/btnNoLimit"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn33" />
+
+        <Button
+            android:id="@+id/btn100"
+            android:layout_width="136dp"
+            android:layout_height="51dp"
+            android:layout_marginStart="34dp"
+            android:layout_marginEnd="56dp"
+            android:backgroundTint="#312C2C"
+            android:text="Limit 100"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btn33"
+            app:layout_constraintTop_toBottomOf="@+id/btnCount" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
